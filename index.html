@@ -36,6 +36,12 @@ nav {
 .nav-links { display: flex; gap: 2rem; align-items: center; }
 .nav-links a { color: rgba(255,255,255,0.65); text-decoration: none; font-size: 13px; font-weight: 500; cursor: pointer; transition: color 0.2s; }
 .nav-links a:hover { color: var(--green); }
+.nav-links > a, .nav-dd-btn, .nav-cta { white-space: nowrap; }
+.nav-corto { display: none; }
+@media (min-width: 769px) and (max-width: 1200px) { .nav-links { gap: 1.1rem; } .nav-links > a, .nav-dd-btn { font-size: 12.5px; } }
+@media (min-width: 769px) and (max-width: 1150px) { .nav-largo { display: none; } .nav-corto { display: inline; } }
+@media (min-width: 769px) and (max-width: 960px) { .logo-text { display: none; } .logo-wrap { margin-right: 1rem; } .nav-links { gap: 0.9rem; } .nav-links > a, .nav-dd-btn { font-size: 12px; } .nav-cta { padding-left: 14px !important; padding-right: 14px !important; } }
+.logo-text { white-space: nowrap; }
 .nav-cta {
   background: var(--mid); color: var(--white); border: none;
   padding: 9px 20px; border-radius: 6px; font-family: 'Poppins', sans-serif;
@@ -1343,6 +1349,7 @@ footer.site-footer { text-align: left; padding: 3rem 2rem 1.5rem; }
     <a class="nav-ww" onclick="showPage('mujeres');closeMobileNav()">We Recruit Women</a>
     <a onclick="showPage('para-empresas');closeMobileNav()">Empresas</a>
     <a onclick="showPage('freelancers');closeMobileNav()">Creativos</a>
+    <a onclick="showPage('salarios');closeMobileNav()"><span class="nav-largo">Calculadora de salarios</span><span class="nav-corto">Calculadora</span></a>
     <div class="nav-dd">
       <button class="nav-dd-btn" onclick="toggleNavDd(this)">Iniciar sesión <svg viewBox="0 0 10 10" fill="currentColor"><path d="M1 3l4 4 4-4"/></svg></button>
       <div class="nav-dd-menu">
